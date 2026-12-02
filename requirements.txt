@@ -1,0 +1,16 @@
+
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+plotly
+matplotlib
+seaborn
+
+# - streamlit – Dashboard
+# - pandas, numpy – Data processing
+# - scikit-learn – Random Forest model
+# - joblib – Load saved model
+# - plotly – Interactive charts
+# - matplotlib, seaborn – Data visualization
