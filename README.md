@@ -2,6 +2,9 @@
 
 An end-to-end Machine Learning project that analyzes historical retail sales, predicts future product demand, and provides inventory recommendations through an interactive Streamlit dashboard.
 
+## Live Link
+:- https://supply-chain-demand-forecasting-5tmr6d6yndtacwmfvz6mpz.streamlit.app/
+
 ## Project Overview
 
 This project uses historical sales data from the Store Item Demand Forecasting dataset to build a demand prediction system. It combines Exploratory Data Analysis (EDA), time-series feature engineering, Machine Learning, and interactive visualization to support data-driven inventory planning.
